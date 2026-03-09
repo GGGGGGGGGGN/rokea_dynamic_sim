@@ -1,0 +1,16 @@
+Metadata-Version: 2.4
+Name: rokae_control
+Version: 0.1.0
+Summary: 结合ROKEA xmate 7pro的模型试一下动力学仿真，看看于sim和real的gap
+Author-email: ccx <810447298@qq.com>
+License: MIT
+Project-URL: Homepage, https://github.com/GGGGGGGGGGN/robot_dynamic_ctl_demo
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Requires-Dist: matplotlib
+Requires-Dist: mujoco>=3.0.0
+Requires-Dist: pyyaml
+Requires-Dist: scipy
+Requires-Dist: xacrodoc
+
+# ROKAE XMATE 7pro机械臂的动力学仿真
